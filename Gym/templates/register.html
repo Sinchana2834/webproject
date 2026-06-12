@@ -1,0 +1,102 @@
+{% extends "base.html" %}
+{% block content %}
+
+<style>
+body {
+    background: linear-gradient(to right, #4e949d, #ffffff);
+}
+
+.register-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+.form-box {
+    background: white;
+    padding: 40px 35px;
+    width: 380px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.form-box h2 {
+    margin-bottom: 25px;
+    color: #0077b6;
+}
+
+.form-box input,
+.form-box select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.form-box input:focus,
+.form-box select:focus {
+    border-color: #0077b6;
+    outline: none;
+    box-shadow: 0 0 8px rgba(0,119,182,0.2);
+}
+
+.form-box button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(to right, #0077b6, #00b4d8);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-box button:hover {
+    background: linear-gradient(to right, #023e8a, #0077b6);
+    transform: scale(1.05);
+}
+
+.form-note {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #777;
+}
+</style>
+
+<div class="register-container">
+    <div class="form-box">
+        <h2>Register</h2>
+
+        <form method="POST">
+
+            <input type="text" name="name" placeholder="Full Name" required>
+
+            <input type="email" name="email" placeholder="Email Address" required>
+
+            <input type="text" name="phone" placeholder="Phone Number" required>
+
+            <!-- IMPORTANT FIX -->
+            <select name="plan" required>
+                <option value="">Select Membership Plan</option>
+                <option value="Basic" {% if plan == "Basic" %}selected{% endif %}>Basic Plan</option>
+                <option value="Standard" {% if plan == "Standard" %}selected{% endif %}>Standard Plan</option>
+                <option value="Premium" {% if plan == "Premium" %}selected{% endif %}>Premium Plan</option>
+            </select>
+
+            <button type="submit">Join Now</button>
+        </form>
+
+        <p class="form-note">Start your fitness journey today 💪</p>
+
+    </div>
+</div>
+
+{% endblock %}

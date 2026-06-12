@@ -1,0 +1,133 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Services - Fitness Club</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #66b5c5, #a6d0f1);
+        }
+
+        .services-section {
+            padding: 20px 10px;
+            text-align: center;
+        }
+
+        .services-section h1 {
+            font-size: 28px;
+            color: #0077b6;
+            margin-bottom: 24px;
+        }
+
+        .services-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .service-card {
+            width: 240px;
+            background: white;
+            padding: 18px;
+            border-radius: 12px;
+            box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+            transition: 0.25s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .service-card h3 {
+            color: #023e8a;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        .service-card p {
+            color: #444;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .icon {
+            font-size: 28px;
+            margin-bottom: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="services-section">
+        <h1>Our Services</h1>
+
+        <div class="services-container">
+
+            <div class="service-card">
+                <div class="icon">🏋️</div>
+                <h3>Strength Training</h3>
+                <p>
+                    Build muscle and improve overall strength with modern equipment
+                    and guided training programs.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon">🏃</div>
+                <h3>Cardio Training</h3>
+                <p>
+                    Improve stamina and heart health with treadmills, cycling,
+                    and high-intensity cardio workouts.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon">👨‍🏫</div>
+                <h3>Personal Training</h3>
+                <p>
+                    Get one-on-one coaching from certified trainers with customized
+                    workout and fitness plans.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon">🥗</div>
+                <h3>Nutrition Guidance</h3>
+                <p>
+                    Receive expert advice on healthy eating and meal planning
+                    to support your fitness goals.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon">🧘</div>
+                <h3>Yoga & Flexibility</h3>
+                <p>
+                    Enhance flexibility, reduce stress, and improve balance
+                    with guided yoga sessions.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="icon">📊</div>
+                <h3>Fitness Tracking</h3>
+                <p>
+                    Monitor your progress with weekly tracking and performance
+                    evaluation sessions.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
+{% endblock %}

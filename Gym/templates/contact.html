@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+{% block content %}
+
+<style>
+/* Background */
+body {
+    background: linear-gradient(to right, #87CEEB, #e0f7ff);
+}
+
+/* Contact Container */
+.contact-container {
+    width: 400px;
+    margin: 60px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* Heading */
+.contact-container h2 {
+    color: #0077b6;
+    margin-bottom: 25px;
+}
+
+/* Inputs & Textarea */
+.contact-container input,
+.contact-container textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #87CEEB;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Focus Effect */
+.contact-container input:focus,
+.contact-container textarea:focus {
+    border-color: #0077b6;
+    box-shadow: 0 0 8px #87CEEB;
+}
+
+/* Textarea Height */
+.contact-container textarea {
+    height: 100px;
+    resize: none;
+}
+
+/* Button */
+.contact-container button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: #00b4d8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button Hover */
+.contact-container button:hover {
+    background: #0077b6;
+}
+</style>
+
+<div class="contact-container">
+    <h2>Contact Us</h2>
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+        {% for category, message in messages %}
+            <p style="color: green;">{{ message }}</p>
+        {% endfor %}
+    {% endwith %}
+
+    <form action="{{ url_for('contact') }}" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <textarea name="message" placeholder="Message" required></textarea>
+        <button type="submit">Send</button>
+    </form>
+</div>
+
+{% endblock %}

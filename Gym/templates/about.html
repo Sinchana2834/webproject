@@ -1,0 +1,125 @@
+{% extends "base.html" %}
+{% block content %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Us - Fitness Club</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #4e949d, #ffffff);
+        }
+
+        .about-section {
+            width: 88%;
+            max-width: 1000px;
+            margin: 32px auto;
+            background: white;
+            padding: 24px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        }
+
+        .about-section h1 {
+            text-align: center;
+            color: #0077b6;
+            font-size: 28px;
+            margin-bottom: 16px;
+        }
+
+        .about-section p {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #444;
+            margin-bottom: 14px;
+            text-align: justify;
+        }
+
+        .features {
+            margin-top: 30px;
+        }
+
+        .features h2 {
+            color: #023e8a;
+            margin-bottom: 15px;
+        }
+
+        .features ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .features ul li {
+            background: #f1f9ff;
+            margin: 8px 0;
+            padding: 10px;
+            border-left: 4px solid #0077b6;
+            border-radius: 5px;
+        }
+
+        .trainer-section {
+            margin-top: 24px;
+            text-align: center;
+        }
+
+        .trainer-section h2 {
+            color: #023e8a;
+        }
+
+        .highlight {
+            color: #0077b6;
+            font-weight: 700;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="about-section">
+        <h1>About Our Gym</h1>
+
+        <p>
+            Welcome to our fitness center where <span class="highlight">strength meets dedication</span>. 
+            We help individuals transform their bodies and build a healthier lifestyle. 
+            Whether you are a beginner or an advanced athlete, our gym provides the right 
+            environment and expert guidance.
+        </p>
+
+        <p>
+            Our mission is to inspire and support every member in achieving their fitness goals 
+            through professional training and a positive atmosphere.
+        </p>
+
+        <div class="features">
+            <h2>What We Offer</h2>
+            <ul>
+                <li>Modern strength and cardio equipment</li>
+                <li>Certified professional trainers</li>
+                <li>Personalized workout plans</li>
+                <li>Weekly fitness tracking</li>
+                <li>Nutrition guidance</li>
+                <li>Clean and hygienic environment</li>
+            </ul>
+        </div>
+
+        <div class="trainer-section">
+            <h2>Our Trainers</h2>
+            <p>
+                Our certified trainers focus on proper technique, injury prevention, 
+                and customized fitness programs to ensure steady progress for every member.
+            </p>
+        </div>
+
+        <p style="text-align:center; font-size:20px; margin-top:30px;">
+            Join us today and start your journey toward a <span class="highlight">stronger and healthier you!</span>
+        </p>
+
+    </div>
+
+</body>
+</html>
+{% endblock %}

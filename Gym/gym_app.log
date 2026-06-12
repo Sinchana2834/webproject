@@ -1,0 +1,75 @@
+2026-02-23 20:50:41,951 - __main__ - INFO - MongoDB Connected Successfully!
+2026-02-23 20:50:42,069 - __main__ - INFO - Unique email index created for users collection
+2026-02-23 20:50:42,121 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-23 20:50:42,121 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-23 20:50:42,125 - werkzeug - INFO -  * Restarting with stat
+2026-02-23 20:50:44,105 - __main__ - INFO - MongoDB Connected Successfully!
+2026-02-23 20:50:44,108 - __main__ - INFO - Unique email index created for users collection
+2026-02-23 20:50:44,132 - werkzeug - WARNING -  * Debugger is active!
+2026-02-23 20:50:44,144 - werkzeug - INFO -  * Debugger PIN: 311-958-446
+2026-02-23 20:50:52,234 - werkzeug - INFO - 127.0.0.1 - - [23/Feb/2026 20:50:52] "GET / HTTP/1.1" 200 -
+2026-02-23 20:50:52,543 - werkzeug - INFO - 127.0.0.1 - - [23/Feb/2026 20:50:52] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-02-23 20:50:56,519 - werkzeug - INFO - 127.0.0.1 - - [23/Feb/2026 20:50:56] "GET / HTTP/1.1" 200 -
+2026-02-23 20:50:58,634 - werkzeug - INFO - 127.0.0.1 - - [23/Feb/2026 20:50:58] "GET /about HTTP/1.1" 200 -
+2026-02-23 20:51:03,106 - werkzeug - INFO - 127.0.0.1 - - [23/Feb/2026 20:51:03] "GET /services HTTP/1.1" 200 -
+2026-02-23 20:51:07,535 - werkzeug - INFO - 127.0.0.1 - - [23/Feb/2026 20:51:07] "GET /membership HTTP/1.1" 200 -
+2026-02-23 20:51:12,196 - werkzeug - INFO - 127.0.0.1 - - [23/Feb/2026 20:51:12] "GET /contact HTTP/1.1" 200 -
+2026-02-23 20:51:21,151 - werkzeug - INFO - 127.0.0.1 - - [23/Feb/2026 20:51:21] "[32mGET /admin HTTP/1.1[0m" 302 -
+2026-02-23 20:51:21,202 - werkzeug - INFO - 127.0.0.1 - - [23/Feb/2026 20:51:21] "GET /admin/login HTTP/1.1" 200 -
+2026-02-23 20:51:21,686 - werkzeug - INFO - 127.0.0.1 - - [23/Feb/2026 20:51:21] "[32mGET /admin HTTP/1.1[0m" 302 -
+2026-02-23 20:51:21,702 - werkzeug - INFO - 127.0.0.1 - - [23/Feb/2026 20:51:21] "GET /admin/login HTTP/1.1" 200 -
+2026-02-23 20:51:33,183 - flask_wtf.csrf - INFO - The CSRF token is missing.
+2026-02-23 20:51:33,186 - werkzeug - INFO - 127.0.0.1 - - [23/Feb/2026 20:51:33] "[31m[1mPOST /admin/login HTTP/1.1[0m" 400 -
+2026-02-23 20:52:59,277 - __main__ - INFO - MongoDB Connected Successfully!
+2026-02-23 20:52:59,279 - __main__ - INFO - Unique email index created for users collection
+2026-02-23 20:52:59,320 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-23 20:52:59,321 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-23 20:52:59,325 - werkzeug - INFO -  * Restarting with stat
+2026-02-23 20:53:00,984 - __main__ - INFO - MongoDB Connected Successfully!
+2026-02-23 20:53:00,985 - __main__ - INFO - Unique email index created for users collection
+2026-02-23 20:53:01,015 - werkzeug - WARNING -  * Debugger is active!
+2026-02-23 20:53:01,024 - werkzeug - INFO -  * Debugger PIN: 311-958-446
+2026-02-23 20:53:10,393 - werkzeug - INFO - 127.0.0.1 - - [23/Feb/2026 20:53:10] "GET / HTTP/1.1" 200 -
+2026-02-23 20:53:14,203 - werkzeug - INFO - 127.0.0.1 - - [23/Feb/2026 20:53:14] "GET /about HTTP/1.1" 200 -
+2026-02-23 20:53:16,077 - werkzeug - INFO - 127.0.0.1 - - [23/Feb/2026 20:53:16] "[32mGET /admin HTTP/1.1[0m" 302 -
+2026-02-23 20:53:16,120 - werkzeug - INFO - 127.0.0.1 - - [23/Feb/2026 20:53:16] "GET /admin/login HTTP/1.1" 200 -
+2026-02-23 20:53:19,752 - flask_wtf.csrf - INFO - The CSRF token is missing.
+2026-02-23 20:53:19,756 - werkzeug - INFO - 127.0.0.1 - - [23/Feb/2026 20:53:19] "[31m[1mPOST /admin/login HTTP/1.1[0m" 400 -
+2026-02-23 20:54:32,008 - werkzeug - INFO - 127.0.0.1 - - [23/Feb/2026 20:54:32] "GET / HTTP/1.1" 200 -
+2026-02-23 20:54:35,122 - werkzeug - INFO - 127.0.0.1 - - [23/Feb/2026 20:54:35] "[32mGET /admin HTTP/1.1[0m" 302 -
+2026-02-23 20:54:35,144 - werkzeug - INFO - 127.0.0.1 - - [23/Feb/2026 20:54:35] "GET /admin/login HTTP/1.1" 200 -
+2026-02-23 20:54:37,676 - flask_wtf.csrf - INFO - The CSRF token is missing.
+2026-02-23 20:54:37,677 - werkzeug - INFO - 127.0.0.1 - - [23/Feb/2026 20:54:37] "[31m[1mPOST /admin/login HTTP/1.1[0m" 400 -
+2026-02-23 20:59:59,257 - __main__ - INFO - MongoDB Connected Successfully!
+2026-02-23 20:59:59,260 - __main__ - INFO - Unique email index created for users collection
+2026-02-23 21:25:54,330 - __main__ - INFO - MongoDB Connected Successfully!
+2026-02-23 21:25:54,333 - __main__ - INFO - Unique email index created for users collection
+2026-02-23 21:25:54,404 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-23 21:25:54,405 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-23 21:25:54,444 - werkzeug - INFO -  * Restarting with stat
+2026-02-23 21:25:56,280 - __main__ - INFO - MongoDB Connected Successfully!
+2026-02-23 21:25:56,282 - __main__ - INFO - Unique email index created for users collection
+2026-02-23 21:25:56,308 - werkzeug - WARNING -  * Debugger is active!
+2026-02-23 21:25:56,316 - werkzeug - INFO -  * Debugger PIN: 311-958-446
+2026-02-23 21:26:41,031 - __main__ - INFO - MongoDB Connected Successfully!
+2026-02-23 21:26:41,033 - __main__ - INFO - Unique email index created for users collection
+2026-02-23 21:26:41,087 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-02-23 21:26:41,088 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-02-23 21:26:41,093 - werkzeug - INFO -  * Restarting with stat
+2026-02-23 21:26:43,045 - __main__ - INFO - MongoDB Connected Successfully!
+2026-02-23 21:26:43,047 - __main__ - INFO - Unique email index created for users collection
+2026-02-23 21:26:43,085 - werkzeug - WARNING -  * Debugger is active!
+2026-02-23 21:26:43,098 - werkzeug - INFO -  * Debugger PIN: 311-958-446
+2026-02-23 21:26:48,416 - werkzeug - INFO - 127.0.0.1 - - [23/Feb/2026 21:26:48] "GET / HTTP/1.1" 200 -
+2026-02-23 21:26:50,188 - werkzeug - INFO - 127.0.0.1 - - [23/Feb/2026 21:26:50] "[32mGET /admin HTTP/1.1[0m" 302 -
+2026-02-23 21:26:50,301 - werkzeug - INFO - 127.0.0.1 - - [23/Feb/2026 21:26:50] "GET /admin/login HTTP/1.1" 200 -
+2026-02-23 21:27:12,339 - werkzeug - INFO -  * Detected change in 'C:\\Users\\Sinchana\\Desktop\\Gym\\app.py', reloading
+2026-02-23 21:27:12,729 - werkzeug - INFO -  * Detected change in 'c:\\Users\\Sinchana\\Desktop\\Gym\\app.py', reloading
+2026-02-23 21:27:13,061 - werkzeug - INFO -  * Restarting with stat
+2026-02-23 21:27:13,283 - werkzeug - INFO -  * Restarting with stat
+2026-02-23 21:31:29,175 - werkzeug - INFO -  * Restarting with stat
+2026-02-23 21:31:29,515 - werkzeug - INFO -  * Restarting with stat

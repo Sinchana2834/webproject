@@ -1,0 +1,145 @@
+    {% extends "base.html" %}
+    {% block content %}
+
+    <style>
+
+    .membership-section {
+        padding: 70px 20px;
+        text-align: center;
+    }
+
+    body{
+        background: linear-gradient(to right, #4e949d, #ffffff);
+    }
+
+    .section-title {
+        font-size: 40px;
+        margin-bottom: 50px;
+        background: linear-gradient(to right, #00ffff, #00b4d8);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .plan-container {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        flex-wrap: nowrap; /* keep all plans on one line */
+        overflow-x: auto; /* allow horizontal scroll on small screens */
+        padding: 10px 8px;
+    }
+
+    .plan-card {
+        min-width: 260px;
+        flex: 0 0 300px;
+        padding: 28px 20px;
+        border-radius: 20px;
+        background: rgba(255,255,255,0.08);
+        backdrop-filter: blur(12px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+        transition: 0.4s ease;
+        position: relative;
+    }
+
+    .plan-card:hover {
+        transform: translateY(-15px);
+        box-shadow: 0 15px 30px rgba(0,180,216,0.6);
+    }
+
+    .plan-card h3 {
+        font-size: 24px;
+        margin-bottom: 10px;
+    }
+
+    .price {
+        font-size: 22px;
+        font-weight: bold;
+        margin: 15px 0;
+    }
+
+    /* Colored borders */
+    .basic {
+        border-top: 5px solid #00b4d8;
+    }
+
+    .standard {
+        border-top: 5px solid #ffb703;
+    }
+
+    .premium {
+        border-top: 5px solid #e63946;
+    }
+
+    /* Badge */
+    .badge {
+        position: absolute;
+        top: -12px;
+        right: 20px;
+        background: #ffb703;
+        color: black;
+        padding: 5px 12px;
+        font-size: 12px;
+        font-weight: bold;
+        border-radius: 20px;
+    }
+
+    /* Button */
+    .plan-card button {
+        padding: 10px 25px;
+        border: none;
+        border-radius: 25px;
+        background: linear-gradient(to right, #00b4d8, #0077b6);
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .plan-card button:hover {
+        background: linear-gradient(to right, #0077b6, #023e8a);
+        transform: scale(1.05);
+    }
+
+    /* hide scrollbar on supported browsers for cleaner look */
+    .plan-container::-webkit-scrollbar { height: 8px; }
+    .plan-container::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.2); border-radius: 8px; }
+
+    </style>
+
+    <div class="membership-section">
+        <h2 class="section-title">Membership Plans</h2>
+
+        <div class="plan-container">
+
+            <div class="plan-card basic">
+                <h3>Basic</h3>
+                <p class="price">₹1000 / month</p>
+                <p>Access to gym equipment</p>
+                <a href="{{ url_for('register') }}?plan=Basic">
+                    <button>Choose Plan</button>
+                </a>
+            </div>
+
+            <div class="plan-card standard">
+                <div class="badge">Most Popular</div>
+                <h3>Standard</h3>
+                <p class="price">₹2000 / month</p>
+                <p>Workout + Diet Plan</p>
+                <a href="{{ url_for('register') }}?plan=Standard">
+                    <button>Choose Plan</button>
+                </a>
+            </div>
+
+            <div class="plan-card premium">
+                <h3>Premium</h3>
+                <p class="price">₹3000 / month</p>
+                <p>Personal Trainer + Full Guidance</p>
+                <a href="{{ url_for('register') }}?plan=Premium">
+                    <button>Choose Plan</button>
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+    {% endblock %}

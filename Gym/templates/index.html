@@ -1,0 +1,311 @@
+{% extends "base.html" %}
+
+{% block content %}
+<!DOCTYPE html>
+<html>
+<head>
+<title>FitPro Elite</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+/* Hero */
+.hero{
+padding:100px 20px;
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url('https://images.unsplash.com/photo-1558611848-73f7eb4001a1');
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-size:50px;
+letter-spacing:2px;
+}
+
+.hero p{
+font-size:18px;
+opacity:0.8;
+}
+
+button{
+padding:12px 25px;
+margin:10px;
+border:none;
+border-radius:30px;
+background:linear-gradient(to right,#00b4d8,#0077b6);
+color:white;
+cursor:pointer;
+font-weight:bold;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+box-shadow:0 0 15px #00b4d8;
+}
+
+.hidden{display:none;}
+
+.panel{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(12px);
+border-radius:20px;
+padding:30px;
+width:90%;
+margin:40px auto;
+}
+
+input,select{
+padding:10px;
+border-radius:20px;
+border:none;
+width:250px;
+margin:8px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+th{
+background:linear-gradient(to right,#00b4d8,#0077b6);
+}
+
+th,td{
+padding:10px;
+border:1px solid rgba(255,255,255,0.2);
+}
+
+textarea{
+width:95%;
+height:45px;
+border-radius:8px;
+border:none;
+padding:6px;
+}
+
+.features{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+padding:50px 20px;
+}
+
+.card{
+background:rgba(255,255,255,0.1);
+padding:20px;
+width:250px;
+border-radius:15px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+footer{
+padding:20px;
+background:rgba(0,0,0,0.5);
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO PAGE -->
+<section class="hero" id="home">
+<h1>FITPRO ELITE</h1>
+<p>Train Hard • Stay Strong • Achieve More</p>
+
+<button onclick="showLogin('trainer')">Trainer Login</button>
+<button onclick="showLogin('trainee')">Trainee Login</button>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+<div class="card">💪 Personalized Weekly Plans</div>
+<div class="card">📊 Progress Monitoring</div>
+<div class="card">🔥 Goal Based Training</div>
+<div class="card">🏆 Professional System</div>
+</section>
+
+<!-- LOGIN PANEL -->
+<section id="loginPanel" class="hidden">
+<div class="panel">
+<h2 id="loginTitle"></h2>
+<input type="text" id="loginUser" placeholder="Username">
+<br>
+<input type="password" id="loginPass" placeholder="Password">
+<br>
+<button onclick="login()">Login</button>
+<button onclick="goHome()">Back</button>
+</div>
+</section>
+
+<!-- TRAINER PANEL -->
+<section id="trainerPanel" class="hidden">
+<div class="panel">
+<h2>Trainer Weekly Setup</h2>
+
+<select id="selectedTrainee">
+<option value="trainee1">Trainee 1</option>
+<option value="trainee2">Trainee 2</option>
+<option value="trainee3">Trainee 3</option>
+</select>
+
+<table>
+<tr>
+<th>Day</th>
+<th>Meal Plan</th>
+<th>Workout Plan</th>
+</tr>
+<tbody id="trainerTable"></tbody>
+</table>
+
+<button onclick="saveWeek()">Save Week</button>
+<button onclick="logout()">Logout</button>
+</div>
+</section>
+
+<!-- TRAINEE PANEL -->
+<section id="traineePanel" class="hidden">
+<div class="panel">
+<h2>Weekly Plan</h2>
+
+<table>
+<thead>
+<tr>
+<th>Day</th>
+<th>Meal</th>
+<th>Workout</th>
+</tr>
+</thead>
+<tbody id="planTable"></tbody>
+</table>
+
+<button onclick="logout()">Logout</button>
+</div>
+</section>
+
+<footer>
+Stay Consistent. Stay Elite.
+</footer>
+
+<script>
+
+let currentRole="";
+let currentUser="";
+let days=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"];
+
+/* Generate Trainer Table */
+function generateTrainerTable(){
+let table="";
+days.forEach(day=>{
+table+=`
+<tr>
+<td><b>${day}</b></td>
+<td><textarea id="meal-${day}"></textarea></td>
+<td><textarea id="workout-${day}"></textarea></td>
+</tr>
+`;
+});
+document.getElementById("trainerTable").innerHTML=table;
+}
+generateTrainerTable();
+
+function showLogin(role){
+currentRole=role;
+document.getElementById("home").classList.add("hidden");
+document.getElementById("loginPanel").classList.remove("hidden");
+document.getElementById("loginTitle").innerText=
+role==="trainer"?"Trainer Login":"Trainee Login";
+}
+
+function goHome(){
+document.getElementById("loginPanel").classList.add("hidden");
+document.getElementById("home").classList.remove("hidden");
+}
+
+function login(){
+let user=document.getElementById("loginUser").value;
+let pass=document.getElementById("loginPass").value;
+
+if(currentRole==="trainer" && user==="trainer" && pass==="1234"){
+document.getElementById("loginPanel").classList.add("hidden");
+document.getElementById("trainerPanel").classList.remove("hidden");
+}
+else if(currentRole==="trainee" &&
+(
+(user==="trainee1" && pass==="1111")||
+(user==="trainee2" && pass==="2222")||
+(user==="trainee3" && pass==="3333")
+)){
+currentUser=user;
+document.getElementById("loginPanel").classList.add("hidden");
+document.getElementById("traineePanel").classList.remove("hidden");
+loadWeek();
+}
+else{
+alert("Invalid Credentials");
+}
+}
+
+function logout(){
+location.reload();
+}
+
+function saveWeek(){
+let trainee=document.getElementById("selectedTrainee").value;
+let weekPlan={};
+
+days.forEach(day=>{
+weekPlan[day]={
+meal:document.getElementById("meal-"+day).value,
+workout:document.getElementById("workout-"+day).value
+};
+});
+
+localStorage.setItem(trainee,JSON.stringify(weekPlan));
+alert("Plan Saved For "+trainee);
+}
+
+function loadWeek(){
+let weekPlan=JSON.parse(localStorage.getItem(currentUser));
+let table=document.getElementById("planTable");
+table.innerHTML="";
+
+if(!weekPlan){
+table.innerHTML="<tr><td colspan='3'>No Plan Available</td></tr>";
+return;
+}
+
+days.forEach(day=>{
+table.innerHTML+=`
+<tr>
+<td>${day}</td>
+<td>${weekPlan[day]?.meal||"-"}</td>
+<td>${weekPlan[day]?.workout||"-"}</td>
+</tr>
+`;
+});
+}
+
+</script>
+
+</body>
+</html>
+{% endblock %}
